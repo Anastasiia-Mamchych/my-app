@@ -1,0 +1,85 @@
+.toast {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    min-width: 260px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(2, 6, 23, 0.15);
+    color: #fff;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    animation: toastIn 280ms ease-out;
+    font-family: system-ui, sans-serif;
+    line-height: 1.4;
+    z-index: 9999;
+}
+
+.toast-info {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+.toast-success {
+    background: linear-gradient(135deg, #16a34a, #15803d);
+}
+.toast-error {
+    background: linear-gradient(135deg, #dc2626, #b91c1c);
+}
+.toast-warning {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.toast-body {
+    flex: 1;
+}
+
+.toast-desc {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-top: 2px;
+}
+
+.toast-close {
+    background: transparent;
+    border: none;
+    color: inherit;
+    font-size: 20px;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0;
+    margin-left: 8px;
+    transition: opacity 0.2s ease;
+}
+.toast-close:hover {
+    opacity: 0.75;
+}
+
+.my-button {
+  background: linear-gradient(135deg, #e473b3, #e25396);
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.4);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.3s ease;
+}
+
+.my-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(79, 70, 229, 0.5);
+}
+
+
+@keyframes toastIn {
+    from {
+        transform: translateY(10px) scale(0.98);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}

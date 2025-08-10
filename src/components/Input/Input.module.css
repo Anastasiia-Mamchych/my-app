@@ -1,0 +1,42 @@
+.wrapper { 
+    position: relative; 
+    display: inline-flex; 
+    align-items: center; 
+}
+
+.input { 
+    padding: 10px 40px 10px 16px; 
+    border: 1px solid #e0e3e7; 
+    border-radius: 10px; 
+    min-width: 240px; 
+    background: #f8fafc;
+    font-size: 16px;
+    color: #222;
+    box-shadow: 0 2px 8px rgba(60, 72, 88, 0.07);
+    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.input:focus {
+    border-color: #4f8cff;
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(79, 140, 255, 0.10);
+    outline: none;
+}
+
+.iconBtn { 
+    position: absolute; 
+    right: 8px; 
+    background: transparent; 
+    border: none; 
+    cursor: pointer; 
+    font-size: 14px; 
+}
+.clearBtn { 
+    margin-bottom: 3px;
+    position: absolute; 
+    right: 32px; 
+    background: transparent; 
+    border: none; 
+    cursor: pointer; 
+    font-size: 18px; 
+}
