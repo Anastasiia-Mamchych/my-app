@@ -31,7 +31,9 @@ Displays a password input field with a visibility toggle icon.
 
 ![Password Input](./public/password.png) 
 ![Password Input](./public/password-1.png)
+#### Text Input Example
 ![TextInput](./public/text-input.png)
+#### number Input Example
 ![numberinput](./public/number.png)
 
 
